@@ -1,4 +1,8 @@
-# AWS Cloud Monitoring & Alert System with SNS Email Notifications
+# ☁️ AWS Cloud Monitoring & Alert System with SNS Email Notifications
+
+<p align="center">   <img src="https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws&logoColor=white" />   <img src="https://img.shields.io/badge/EC2-Compute-orange?logo=amazonec2&logoColor=white" />   <img src="https://img.shields.io/badge/CloudWatch-Monitoring-purple?logo=amazonaws&logoColor=white" />   <img src="https://img.shields.io/badge/SNS-Notifications-red?logo=amazonaws&logoColor=white" />   <img src="https://img.shields.io/badge/IAM-Security-yellow?logo=amazonaws&logoColor=white" />   <img src="https://img.shields.io/badge/Linux-Ubuntu-E95420?logo=ubuntu&logoColor=white" />   <img src="https://img.shields.io/badge/DevOps-Project-blue?logo=devops&logoColor=white" /> </p>
+
+<p align="center">   <strong>🚀 Real-Time Infrastructure Monitoring | 📊 Cloud Observability | 🔔 Automated Email Alerts</strong> </p>
 
 A hands-on AWS Cloud project that monitors EC2 instance performance using Amazon CloudWatch and sends automated email notifications through Amazon SNS when configured alarm conditions are triggered.
 
